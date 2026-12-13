@@ -11,7 +11,7 @@
 | Milestone | Slides (PDF) | Editable / Presentation Deck (PPTX) | Status |
 | :--- | :--- | :--- | :---: |
 | **Project Proposal** | [`proposal/SolarVision.pdf`](proposal/SolarVision.pdf) | [`proposal/SolarVision.pptx`](proposal/SolarVision.pptx) | Completed |
-| **Midterm Progress Report** | [`midterm/midterm.pdf`](midterm/midterm.pdf) | [`midterm/midterm.pptx`](midterm/midterm.pptx) | Completed |
+| **Midterm Progress Report** | [`midterm/midterm.pdf`](midterm/midterm.pdf) ([Speaker Script](midterm/SolarVision_Midterm_Hebrew_Speaker_Script.pdf)) | [`midterm/midterm.pptx`](midterm/midterm.pptx) | Completed |
 
 ---
 
@@ -126,8 +126,9 @@ SolarVision-Ai/
 │   └── SolarVision.pptx                          # Project Proposal editable deck (PowerPoint)
 │
 └── midterm/                                      # Milestone 2: Midterm Progress Report deliverables
-    ├── midterm.pdf                               # Final 12-slide Midterm Presentation (PDF)
-    ├── midterm.pptx                              # Final 12-slide Midterm Presentation (PowerPoint)
+    ├── midterm.pdf                               # Final 13-slide Midterm Presentation (PDF)
+    ├── midterm.pptx                              # Final 13-slide Midterm Presentation (PowerPoint)
+    ├── SolarVision_Midterm_Hebrew_Speaker_Script.pdf # 13-page RTL Hebrew Zoom speaker script (PDF)
     └── figures/                                  # High-resolution analysis charts (fig1 - fig4)
         ├── fig1_deduplication_showcase.png
         ├── fig2_filtered_788_viewpoint_distribution.png
